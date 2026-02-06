@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>克苏鲁涂鸦跳跃：阈限梦魇</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header>
+      <h1>克苏鲁涂鸦跳跃：阈限梦魇</h1>
+      <p>左右方向键移动，避开异常平台，踏上逆向电梯。</p>
+    </header>
+    <main>
+      <div class="hud">
+        <div>高度：<span id="score">0</span>m</div>
+        <div>层级：<span id="level">Backrooms</span></div>
+        <div>状态：<span id="status">存活</span></div>
+      </div>
+      <canvas id="game" width="480" height="640"></canvas>
+    </main>
+    <aside class="legend">
+      <h2>异象平台</h2>
+      <ul>
+        <li><span class="chip scp">SCP</span> 收容栈：稳定踏板</li>
+        <li><span class="chip fnaf">FNaF</span> 闪烁踏板：短暂消失</li>
+        <li><span class="chip liminal">后室</span> 湿滑地面：跳跃加成</li>
+        <li><span class="chip y2k">千禧核</span> 荧光基座：高弹跳</li>
+      </ul>
+    </aside>
+  </div>
+  <div class="overlay hidden" id="gameOver">
+    <div class="panel">
+      <h2>深海之梦断裂</h2>
+      <p>最高高度 <span id="finalScore">0</span>m</p>
+      <button id="restart">重新潜入</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
